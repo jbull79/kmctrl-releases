@@ -1,6 +1,6 @@
 # KMctrl
 
-**KMctrl** lets one Mac control another Mac's **keyboard and mouse over the local network** —
+**KMctrl** lets one Mac control other Macs' **keyboard and mouse over the local network** —
 no cloud, no accounts. Built for bridging a locked-down / MDM work Mac to a personal one:
 **window mode needs no permissions**, so it works without admin rights.
 
@@ -8,9 +8,10 @@ Source code: [github.com/jbull79/kmctrl](https://github.com/jbull79/kmctrl). Bui
 
 ## Download
 
-### ▶︎ [Download KMctrl 1.0.2 (.zip)](https://github.com/jbull79/kmctrl-releases/raw/main/KMctrl-1.0.2.zip)
+### ▶︎ [Download KMctrl 1.1 (.zip)](https://github.com/jbull79/kmctrl-releases/raw/main/KMctrl-1.1.zip)
 
-Requires macOS 13+, Apple Silicon. Install on **both** Macs.
+Requires macOS 12 Monterey or later, Apple Silicon or Intel. Install on **every** Mac — one
+Mac can drive several.
 
 ## Install
 
