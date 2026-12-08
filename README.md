@@ -8,7 +8,7 @@ Source code: [github.com/jbull79/kmctrl](https://github.com/jbull79/kmctrl). Bui
 
 ## Download
 
-### ▶︎ [Download KMctrl 1.1 (.zip)](https://github.com/jbull79/kmctrl-releases/raw/main/KMctrl-1.1.zip)
+### ▶︎ [Download KMctrl 1.1.1 (.zip)](https://github.com/jbull79/kmctrl-releases/raw/main/KMctrl-1.1.1.zip)
 
 Requires macOS 12 Monterey or later, Apple Silicon or Intel. Install on **every** Mac — one
 Mac can drive several.
